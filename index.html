@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>ADHWA CAKE - Official Store</title>
     <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
         :root {
@@ -272,7 +273,7 @@
             -webkit-tap-highlight-color: transparent;
         }
 
-        .view-cart-btn i {
+        .view-cart-btn .ic {
             font-size: 16px;
             color: var(--accent-dark);
         }
@@ -422,7 +423,7 @@
             color: #888;
         }
 
-        .cart-empty i {
+        .cart-empty .ic {
             font-size: 48px;
             margin-bottom: 12px;
             color: var(--accent-color);
@@ -585,9 +586,12 @@
             .card[data-pos="-2"] { transform: translateX(-320px) scale(0.7) rotate(-12deg); opacity: 0.4; }
             .bg-watermark { font-size: 14vw; }
         }
+        .ic{display:inline-block;height:1em;width:1em;fill:currentColor;vertical-align:-0.125em;flex:none}
     </style>
 </head>
 <body>
+    <!-- Ikon: Font Awesome Free (CC BY 4.0) https://fontawesome.com/license/free -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-cart-plus" viewBox="0 0 640 512"><path d="M0 8C0-5.3 10.7-16 24-16h45.3c27.1 0 50.3 19.4 55.1 46l.4 2h412.7c20 0 35.1 18.2 31.4 37.9l-31.1 165.9c-5.7 30.3-32.1 52.2-62.9 52.2H171.3l5.1 28.3c2.1 11.4 12 19.7 23.6 19.7h256c13.3 0 24 10.7 24 24s-10.7 24-24 24H200.1c-34.8 0-64.6-24.9-70.8-59.1L77.2 38.6c-.7-3.8-4-6.6-7.9-6.6H24C10.7 32 0 21.3 0 8m160 456a48 48 0 1 1 96 0 48 48 0 1 1-96 0m224 0a48 48 0 1 1 96 0 48 48 0 1 1-96 0M336 78.4c-13.3 0-24 10.7-24 24V136h-33.6c-13.3 0-24 10.7-24 24s10.7 24 24 24H312v33.6c0 13.3 10.7 24 24 24s24-10.7 24-24V184h33.6c13.3 0 24-10.7 24-24s-10.7-24-24-24H360v-33.6c0-13.3-10.7-24-24-24"/></symbol><symbol id="i-basket-shopping" viewBox="0 0 576 512"><path d="M288 0c6.6 0 12.9 2.7 17.4 7.5l144 152 .5.5H528c17.7 0 32 14.3 32 32 0 14.5-9.6 26.7-22.8 30.7l-46.1 207.2c-6.5 29.3-32.5 50.1-62.5 50.1H147.3c-30 0-56-20.8-62.5-50.1l-46-207.2C25.6 218.8 16 206.5 16 192c0-17.7 14.3-32 32-32h78.1l.5-.5 144-152C275.1 2.7 281.4 0 288 0m0 58.9L192.2 160h191.6zM208 264c0-13.3-10.7-24-24-24s-24 10.7-24 24v112c0 13.3 10.7 24 24 24s24-10.7 24-24zm80-24c-13.3 0-24 10.7-24 24v112c0 13.3 10.7 24 24 24s24-10.7 24-24V264c0-13.3-10.7-24-24-24m128 24c0-13.3-10.7-24-24-24s-24 10.7-24 24v112c0 13.3 10.7 24 24 24s24-10.7 24-24z"/></symbol><symbol id="i-qrcode" viewBox="0 0 448 512"><path d="M64 160h64V96H64zM0 80c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48zm64 336h64v-64H64zM0 336c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48zM320 96v64h64V96zm-16-64h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48h-96c-26.5 0-48-21.5-48-48V80c0-26.5 21.5-48 48-48m-16 320a32 32 0 1 1 0-64 32 32 0 1 1 0 64m0 64c17.7 0 32 14.3 32 32s-14.3 32-32 32-32-14.3-32-32 14.3-32 32-32m96 32c0-17.7 14.3-32 32-32s32 14.3 32 32-14.3 32-32 32-32-14.3-32-32m32-96a32 32 0 1 1 0-64 32 32 0 1 1 0 64m-32 32a32 32 0 1 1-64 0 32 32 0 1 1 64 0"/></symbol><symbol id="i-xmark" viewBox="0 0 384 512"><path d="M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l137.3-137.4 137.4 137.3c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256l137.3-137.4c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7z"/></symbol><symbol id="i-trash-can" viewBox="0 0 448 512"><path d="M136.7 5.9C141.1-7.2 153.3-16 167.1-16H281c13.8 0 26 8.8 30.4 21.9L320 32h96c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 96 0 81.7 0 64s14.3-32 32-32h96zM32 144h384v304c0 35.3-28.7 64-64 64H96c-35.3 0-64-28.7-64-64zm88 64c-13.3 0-24 10.7-24 24v192c0 13.3 10.7 24 24 24s24-10.7 24-24V232c0-13.3-10.7-24-24-24m104 0c-13.3 0-24 10.7-24 24v192c0 13.3 10.7 24 24 24s24-10.7 24-24V232c0-13.3-10.7-24-24-24m104 0c-13.3 0-24 10.7-24 24v192c0 13.3 10.7 24 24 24s24-10.7 24-24V232c0-13.3-10.7-24-24-24"/></symbol><symbol id="i-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157m-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6m101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6"/></symbol></svg>
 
     <!-- Header Navigation -->
     <header>
@@ -598,7 +602,7 @@
                     <textPath href="#curve" startOffset="50%" text-anchor="middle">CAKE & COOKIES</textPath>
                 </text>
             </svg>
-            <img src="title.png" alt="ADHWA CAKE" class="brand-title-img">
+            <img src="title.webp" alt="ADHWA CAKE" class="brand-title-img" width="440" height="440" decoding="async">
         </div>
     </header>
 
@@ -627,12 +631,12 @@
             <div class="action-group">
                 <!-- Tombol Beli -->
                 <button class="add-to-cart-btn" id="addToCartBtn">
-                    <i class="fa-solid fa-cart-plus"></i> Tambah ke Keranjang
+                    <svg class="ic" style="width:1.25em" aria-hidden="true"><use href="#i-cart-plus"/></svg> Tambah ke Keranjang
                 </button>
 
                 <!-- Tombol Ikon Tas Keranjang di Bawah -->
                 <button class="view-cart-btn" id="openCartBtn">
-                    <i class="fa-solid fa-basket-shopping"></i>
+                    <svg class="ic" style="width:1.125em" aria-hidden="true"><use href="#i-basket-shopping"/></svg>
                     <span>Keranjang Belanja</span>
                     <span class="cart-count-badge" id="cartBadge">0</span>
                 </button>
@@ -641,9 +645,9 @@
 
         <!-- QR Code Pembayaran Section -->
         <div class="payment-section">
-            <div class="payment-title"><i class="fa-solid fa-qrcode"></i> QR Code Pembayaran</div>
-            <!-- Ganti src="qris.png" dengan nama file QR code pembayaran Anda -->
-            <img src="qris.png" alt="QR Code Pembayaran" class="qr-code-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'150\' height=\'150\'><rect width=\'150\' height=\'150\' fill=\'%23f4eae1\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-size=\'12\' fill=\'%238c684d\'>QR Code (qris.png)</text></svg>'">
+            <div class="payment-title"><svg class="ic" style="width:0.875em" aria-hidden="true"><use href="#i-qrcode"/></svg> QR Code Pembayaran</div>
+            <!-- Ganti src="qris.webp" dengan nama file QR code pembayaran Anda -->
+            <img src="qris.webp" alt="QR Code Pembayaran" class="qr-code-img" width="150" height="150" decoding="async" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'150\' height=\'150\'><rect width=\'150\' height=\'150\' fill=\'%23f4eae1\'/><text x=\'50%\' y=\'50%\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-size=\'12\' fill=\'%238c684d\'>QR Code (qris.png)</text></svg>'">
             <div class="payment-instruction">
                 Scan QR code di atas untuk melakukan pembayaran, lalu lampirkan bukti transfer/pembayaran melalui WhatsApp saat melakukan pemesanan.
             </div>
@@ -661,8 +665,8 @@
     <div class="cart-overlay" id="cartOverlay"></div>
     <div class="cart-drawer" id="cartDrawer">
         <div class="cart-header">
-            <h3><i class="fa-solid fa-basket-shopping"></i> Keranjang Belanja</h3>
-            <button class="close-cart-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+            <h3><svg class="ic" style="width:1.125em" aria-hidden="true"><use href="#i-basket-shopping"/></svg> Keranjang Belanja</h3>
+            <button class="close-cart-btn" id="closeCartBtn"><svg class="ic" style="width:0.75em" aria-hidden="true"><use href="#i-xmark"/></svg></button>
         </div>
         <div class="cart-body" id="cartBody">
             <!-- Dynamic Cart Items -->
@@ -677,7 +681,7 @@
                 <span id="totalPriceVal">Rp 0</span>
             </div>
             <button class="checkout-btn" onclick="checkoutWhatsApp()">
-                <i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp
+                <svg class="ic" style="width:0.875em" aria-hidden="true"><use href="#i-whatsapp"/></svg> Checkout via WhatsApp
             </button>
         </div>
     </div>
@@ -699,7 +703,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-1.png"
+                image: "kue-1.webp"
             },
             {
                 id: 2,
@@ -709,7 +713,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-2.png"
+                image: "kue-2.webp"
             },
             {
                 id: 3,
@@ -719,7 +723,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-3.png"
+                image: "kue-3.webp"
             },
             {
                 id: 4,
@@ -729,7 +733,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-4.png"
+                image: "kue-4.webp"
             },
             {
                 id: 5,
@@ -739,7 +743,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-5.png"
+                image: "kue-5.webp"
             },
             {
                 id: 6,
@@ -749,7 +753,7 @@
                     "250g": 18000,
                     "500g": 32000
                 },
-                image: "kue-6.png"
+                image: "kue-6.webp"
             }
         ];
 
@@ -788,6 +792,7 @@
                 const img = document.createElement('img');
                 img.src = prod.image;
                 img.alt = prod.name;
+                img.width = 720; img.height = 693; img.decoding = 'async';
                 img.onerror = function() {
                     this.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 24 24" fill="none" stroke="%23b85c14" stroke-width="1"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg>';
                 };
@@ -886,7 +891,7 @@
             if (cart.length === 0) {
                 cartBody.innerHTML = `
                     <div class="cart-empty">
-                        <i class="fa-solid fa-basket-shopping"></i>
+                        <svg class="ic" style="width:1.125em" aria-hidden="true"><use href="#i-basket-shopping"/></svg>
                         <p>Keranjang belanjaan masih kosong</p>
                     </div>
                 `;
@@ -910,7 +915,7 @@
                                 <button class="qty-btn" onclick="updateQty(${index}, 1)">+</button>
                             </div>
                         </div>
-                        <button class="remove-item-btn" onclick="removeItem(${index})"><i class="fa-solid fa-trash-can"></i></button>
+                        <button class="remove-item-btn" onclick="removeItem(${index})"><svg class="ic" style="width:0.875em" aria-hidden="true"><use href="#i-trash-can"/></svg></button>
                     `;
                     cartBody.appendChild(cartItemEl);
                 });
